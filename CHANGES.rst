@@ -13,6 +13,11 @@ Changes
 - Fix: ``CURRENCY`` and ``ORIGCURRENCY`` now write ``CURRATE`` before ``CURSYM``,
   the order OFX defines; parsers that validate the order (e.g. libofx) dropped
   the rate.
+- Credit card statements: a plugin sets ``Statement.credit_card = True`` to have
+  the statement written as ``CCSTMTRS`` (``CREDITCARDMSGSRSV1``) with
+  ``CCACCTFROM``. ``Statement.fi_org`` and ``fi_id`` write the financial
+  institution (``FI``) in the signon response. Statements that set neither are
+  written as before.
 
 
 0.9.3 (2025-09-10)
