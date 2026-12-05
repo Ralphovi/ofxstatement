@@ -10,6 +10,9 @@ Changes
 - Fix: a timezone-aware datetime at midnight UTC was written as a bare date
   followed by a zone (``20210101[0.0]``), which OFX does not allow; it is now
   written with its time (``20210101000000.000[0.0]``).
+- Fix: ``CURRENCY`` and ``ORIGCURRENCY`` now write ``CURRATE`` before ``CURSYM``,
+  the order OFX defines; parsers that validate the order (e.g. libofx) dropped
+  the rate.
 
 
 0.9.3 (2025-09-10)
