@@ -7,6 +7,9 @@ Changes
 - ``convert`` builds and encodes the OFX document before opening the output
   file, so a failure while building or encoding it no longer truncates an
   existing file.
+- Fix: a timezone-aware datetime at midnight UTC was written as a bare date
+  followed by a zone (``20210101[0.0]``), which OFX does not allow; it is now
+  written with its time (``20210101000000.000[0.0]``).
 
 
 0.9.3 (2025-09-10)
