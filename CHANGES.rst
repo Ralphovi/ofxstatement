@@ -18,6 +18,8 @@ Changes
   ``CCACCTFROM``. ``Statement.fi_org`` and ``fi_id`` write the financial
   institution (``FI``) in the signon response. Statements that set neither are
   written as before.
+- Reproducible output: when ``SOURCE_DATE_EPOCH`` is set, ``DTSERVER`` is taken
+  from it, so converting the same input twice gives byte-identical files.
 
 
 0.9.3 (2025-09-10)
