@@ -20,6 +20,10 @@ Changes
   written as before.
 - Reproducible output: when ``SOURCE_DATE_EPOCH`` is set, ``DTSERVER`` is taken
   from it, so converting the same input twice gives byte-identical files.
+- New ``convert`` option ``--exact-amounts``: amounts with more decimals than
+  their field's precision are written in full instead of rounded; an amount
+  that does not fit OFX's 32 characters fails the conversion. Off by default;
+  whole-cent amounts are written as before.
 
 
 0.9.3 (2025-09-10)
